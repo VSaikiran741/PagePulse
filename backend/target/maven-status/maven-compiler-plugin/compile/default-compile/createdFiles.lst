@@ -1,0 +1,13 @@
+com\pagepulse\model\AuditError.class
+com\pagepulse\service\AuditService.class
+com\pagepulse\exception\InvalidURLException.class
+com\pagepulse\config\OpenApiConfig.class
+com\pagepulse\exception\TimeoutException.class
+com\pagepulse\config\CorsConfig.class
+com\pagepulse\controller\AuditController.class
+com\pagepulse\exception\NonHTMLException.class
+com\pagepulse\model\AuditReport.class
+com\pagepulse\model\ApiResponse.class
+com\pagepulse\model\AuditReport$AuditReportBuilder.class
+com\pagepulse\model\AuditRequest.class
+com\pagepulse\PagePulseApplication.class
